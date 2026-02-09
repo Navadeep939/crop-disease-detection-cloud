@@ -12,7 +12,7 @@ Unlike static local scripts, this project is a full-stack web application design
 
 <img width="1710" height="1107" alt="Screenshot 2026-02-10 at 1 05 14 AM" src="https://github.com/user-attachments/assets/cbe0bdf0-16f7-4724-91da-449a9a46bbf0" />
 
-#output image
+# output image
 
 
 <img width="1710" height="1107" alt="Screenshot 2026-02-10 at 1 09 15 AM" src="https://github.com/user-attachments/assets/3eb49f88-77b5-43aa-a500-c86010cec387" />
