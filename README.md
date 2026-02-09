@@ -14,7 +14,9 @@ Unlike static local scripts, this project is a full-stack web application design
 
 #output image
 
-![Uploading Screenshot 2026-02-10 at 1.09.15 AM.png…]()
+
+<img width="1710" height="1107" alt="Screenshot 2026-02-10 at 1 09 15 AM" src="https://github.com/user-attachments/assets/3eb49f88-77b5-43aa-a500-c86010cec387" />
+
 
 
 
