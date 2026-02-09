@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block content %}
+  <div class="badge">Prediction Output</div>
+  <h1>Prediction Result</h1>
+
+  {% if error %}
+    <div class="error">{{ error }}</div>
+  {% endif %}
+
+  {% if prediction %}
+    <div class="meta">
+      <strong>Prediction:</strong> {{ prediction }}<br />
+      {% if confidence %}
+        <strong>Confidence:</strong> {{ confidence|floatformat:2 }}
+      {% endif %}
+    </div>
+  {% else %}
+    <p>No prediction yet. Upload an image to get a result.</p>
+  {% endif %}
+
+  <a class="logout" href="{% url 'upload' %}">Upload another image</a>
+  <br />
+  <a class="logout" href="{% url 'logout' %}">Logout</a>
+{% endblock %}

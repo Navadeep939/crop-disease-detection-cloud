@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+media/
+crop_dataset/
+models/*.h5
+models/*.keras
+models/*.ckpt
+.env
+.env.*
+.DS_Store

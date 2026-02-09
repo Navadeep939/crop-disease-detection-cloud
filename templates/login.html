@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+
+{% block content %}
+  <div class="badge">Secure Access</div>
+  <h1>Crop Disease Detection</h1>
+  <p>Sign in to upload a crop leaf image and detect disease.</p>
+
+  {% if form.errors %}
+    <div class="error">Invalid username or password.</div>
+  {% endif %}
+
+  <form method="post">
+    {% csrf_token %}
+    <label for="id_username">Username</label>
+    <input type="text" name="username" id="id_username" required />
+
+    <label for="id_password">Password</label>
+    <input type="password" name="password" id="id_password" required />
+
+    <button type="submit">Login</button>
+  </form>
+{% endblock %}

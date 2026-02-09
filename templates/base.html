@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crop Disease Detection</title>
+    <style>
+      :root {
+        --bg: #0e1b17;
+        --bg-accent: #143026;
+        --card: #0f2620;
+        --text: #e6f3ee;
+        --muted: #9bc2b2;
+        --accent: #6bd68a;
+        --danger: #ffb3a7;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans", Arial, sans-serif;
+        background: radial-gradient(circle at top, #173a2f, var(--bg));
+        color: var(--text);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+      }
+
+      .card {
+        width: min(520px, 95vw);
+        background: var(--card);
+        border: 1px solid rgba(107, 214, 138, 0.2);
+        border-radius: 18px;
+        padding: 28px;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+      }
+
+      h1 {
+        margin: 0 0 10px;
+        font-size: 26px;
+        letter-spacing: 0.5px;
+      }
+
+      p {
+        margin: 0 0 18px;
+        color: var(--muted);
+      }
+
+      label {
+        display: block;
+        font-size: 14px;
+        margin-bottom: 6px;
+        color: var(--muted);
+      }
+
+      input[type="text"],
+      input[type="password"],
+      input[type="file"] {
+        width: 100%;
+        padding: 12px;
+        border-radius: 10px;
+        border: 1px solid rgba(155, 194, 178, 0.2);
+        background: #0b1b16;
+        color: var(--text);
+        margin-bottom: 16px;
+      }
+
+      button {
+        width: 100%;
+        padding: 12px;
+        border: none;
+        border-radius: 10px;
+        background: var(--accent);
+        color: #0c1f18;
+        font-weight: 700;
+        cursor: pointer;
+      }
+
+      .meta {
+        margin-top: 12px;
+        font-size: 13px;
+        color: var(--muted);
+      }
+
+      .badge {
+        display: inline-block;
+        padding: 6px 10px;
+        border-radius: 999px;
+        background: rgba(107, 214, 138, 0.15);
+        color: var(--accent);
+        font-size: 13px;
+        margin-bottom: 12px;
+      }
+
+      .error {
+        color: var(--danger);
+        margin-bottom: 12px;
+      }
+
+      .logout {
+        display: inline-block;
+        margin-top: 16px;
+        color: var(--muted);
+        text-decoration: none;
+        font-size: 13px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      {% block content %}{% endblock %}
+    </div>
+  </body>
+</html>

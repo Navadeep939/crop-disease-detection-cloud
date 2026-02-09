@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block content %}
+  <div class="badge">Upload Image</div>
+  <h1>Upload Crop Leaf</h1>
+  <p>Select a clear leaf image to run the CNN model.</p>
+
+  <form method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+    <label for="id_image">Leaf Image</label>
+    <input type="file" name="image" id="id_image" accept="image/*" required />
+    <button type="submit">Run Prediction</button>
+  </form>
+
+  <a class="logout" href="{% url 'logout' %}">Logout</a>
+{% endblock %}
