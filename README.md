@@ -24,27 +24,29 @@ Update `core/model.py` if your labels or preprocessing differ.
 # Project Structure
 
 
+
+
       crop-disease-detection/
-│
-├── core/                   # Project configuration
-│   ├── settings.py         # Django settings (DB, Static files)
-│   ├── urls.py             # Main routing
-│   └── wsgi.py
-│
-├── detector/               # Main application app
-│   ├── migrations/         # DB Migrations
-│   ├── ml_model/           # CNN model files & logic
-│   │   ├── model.h5
-│   │   └── predictor.py    # Inference logic
-│   ├── templates/          # HTML Templates (Login, Upload, Results)
-│   ├── views.py            # View logic
-│   └── models.py           # DB Models (User, Prediction)
-│
-├── static/                 # CSS, JS, Images
-├── media/                  # User uploaded images
-├── requirements.txt        # Python dependencies
-├── manage.py               # Django command utility
-└── .env                    # Environment variables
+
+     ├── core/                   # Project configuration
+     │   ├── settings.py         # Django settings (DB, Static files)
+     │   ├── urls.py             # Main routing
+     │   └── wsgi.py
+     │
+     ├── detector/               # Main application app
+     │   ├── migrations/         # DB Migrations
+     │   ├── ml_model/           # CNN model files & logic
+     │   │   ├── model.h5
+     │   │   └── predictor.py    # Inference logic
+     │   ├── templates/          # HTML Templates (Login, Upload, Results)
+     │   ├── views.py            # View logic
+     │   └── models.py           # DB Models (User, Prediction)
+     │
+     ├── static/                 # CSS, JS, Images
+     ├── media/                  # User uploaded images
+     ├── requirements.txt        # Python dependencies
+     ├── manage.py               # Django command utility
+     └── .env                    # Environment variables
 
 # Cloud Database Setup (PostgreSQL)
 
@@ -58,14 +60,14 @@ To switch from SQLite to PostgreSQL:
 
 
          # In settings.py
-import dj_database_url
-import os
+     import dj_database_url
+     import os
 
-DATABASES = {
+    DATABASES = {
     'default': dj_database_url.config(
         default=os.environ.get('DATABASE_URL')
     )
-}
+    }
 
 
 
